@@ -426,7 +426,7 @@ function login() {
   }
 
   // ✅ CORRECT LOGIN
-  if (username.toLowerCase() === "smither6069@gmail.com" && password === "Smither4321$") {
+  if (username.toLowerCase() === "smither6069@gmail.com" && password === "Mikeel1919$") {
 
     localStorage.setItem("loggedIn", "true");
     localStorage.setItem("username", username);
