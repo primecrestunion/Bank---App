@@ -487,7 +487,7 @@ function logout() {
 
 function loadUser() {
   document.getElementById("welcome-text").innerText =
-    "Hello Michael";
+    "Hello David Woods";
 
   document.getElementById("user-name").innerText = "Michael";
 }
