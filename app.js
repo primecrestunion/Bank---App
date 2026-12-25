@@ -489,7 +489,7 @@ function loadUser() {
   document.getElementById("welcome-text").innerText =
     "Hello David Woods";
 
-  document.getElementById("user-name").innerText = "Michael";
+  document.getElementById("user-name").innerText = "David";
 }
 
 
